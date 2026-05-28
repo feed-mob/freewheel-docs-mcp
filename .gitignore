@@ -1,0 +1,20 @@
+# Build artifacts
+node_modules/
+dist/
+
+# Source data (raw markdown is not shipped; only the built .sqlite is)
+scraped/
+scraped.zip
+__MACOSX/
+
+# Local logs / OS / editor cruft
+*.log
+.DS_Store
+.env
+.env.*
+
+# Other tool state colocated in this workspace (NOT part of this project)
+.claude/
+.grok/
+.antigravitycli/
+openclaw_use_cases.md
