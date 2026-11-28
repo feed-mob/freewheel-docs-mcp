@@ -14,7 +14,7 @@
     "build:db": "python3 scripts/build_db.py"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.20.0",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "express": "^5.0.1"
   },
   "devDependencies": {
